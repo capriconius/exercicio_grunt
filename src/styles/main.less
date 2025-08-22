@@ -1,0 +1,62 @@
+@fontePrincipal: roboto, sans-serif;
+@corDeFundo :rgb(0, 0, 0);
+@corDeTexto:white;
+@corButton:aqua;
+
+body {
+    background-color: @corDeFundo;
+    color: @corDeTexto;
+}
+
+h1 {
+    font-family: @fontePrincipal ;
+    font-size:3em;
+}
+
+main {
+    max-width:960px;
+    width:100%;
+    margin:0 auto;
+    font-size:2em;
+    text-align: center;
+}
+
+button {
+    padding:16px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size:1.3em;
+    margin-top:16px;
+    margin-bottom:16px;
+    border-radius:8px;
+    background-color: @corButton;
+    color: @corDeFundo;
+    font-family: @fontePrincipal;
+}
+
+input {
+    display: block;
+    margin:16px auto 0;
+    font-size:2em;
+    max-width:120px;
+    border:none;
+    background-color:transparent;
+    text-align: center;
+    color: @corDeTexto;
+    border-radius: 6px solid  @corDeTexto;
+}
+
+.resultado {
+    max-width:300px;
+    width:100%;
+    padding:16px;
+    margin:0 auto;
+    border: 2px solid white;
+    display: none;
+}
+
+span {
+    font-weight:bold;
+    font-size: 3em;
+    display: block;
+}
